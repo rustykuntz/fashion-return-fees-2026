@@ -39,7 +39,7 @@ Verified return shipping fees, per-item restocking fees, cash-refund windows, st
 | Free People (US) | Dresses & Contemporary | US | $5.95 | $0.00 | 30d | Original payment or exchange | Free in-store | [Policy](https://www.freepeople.com/help/returns-exchanges) |
 | Urban Outfitters (US) | Everyday Apparel | US | $5.00 | $0.00 | 30d | Original payment | Free in-store | [Policy](https://www.urbanoutfitters.com/help/return-policy) |
 | Zara (US) | Fast Fashion | US | $4.95 | $0.00 | 30d | Original payment | Free in-store (UK mail/drop-off £2.95) | [Policy](https://www.zara.com/us/en/help-center/HowToReturn) |
-| ASOS (Frequent / Guest) | Fast Fashion | US / UK | $4.99 | $0.00 | 28d | Original payment | UK £3.95 for guest or >70% return rate | [Policy](https://www.asos.com/us/customer-care/returns-refunds/) |
+| ASOS (US, guest / Fair Use) | Fast Fashion | US | $4.95 | $0.00 | 28d | Original payment | Free for qualifying accounts; guest/Fair Use $4.95/parcel (UK £3.95) | [Policy](https://www.asos.com/us/customer-care/returns-refunds/how-do-i-return-something-to-you-from-the-us/) |
 | Aritzia (US) | Dresses & Contemporary | US | $0.00 | $0.00 | 14d | Cash (14d), store credit (15-30d) | Free US w/ account; sale 50%+ off is final sale | [Policy](https://www.aritzia.com/us/en/returns-and-exchanges) |
 | Lululemon (US) | Activewear | US | $0.00 | $0.00 | 30d | Original payment or exchange | Free mail & in-store (holiday to Jan 23); WMTM final sale for non-members | [Policy](https://info.lululemon.com/help/returns) |
 | Mango (US) | Everyday Apparel | US | $0.00 | $0.00 | 30d | Original payment | Free in-store & USPS drop-off code | [Policy](https://shop.mango.com/us/en/help/returns) |

@@ -286,18 +286,18 @@
       "verified_date": "2026-12-20"
     },
     {
-      "brand": "ASOS (Frequent / Guest)",
+      "brand": "ASOS (US, guest / Fair Use)",
       "category": "Fast Fashion",
-      "region": "US / UK",
-      "mail_fee_usd": 4.99,
+      "region": "US",
+      "mail_fee_usd": 4.95,
       "per_item_fee_usd": 0.0,
       "in_store_return": "Online only",
       "refund_type": "Original payment",
       "window_days": 28,
-      "fee_waiver": "Free for standard low-return accounts keeping minimum order value",
-      "final_sale_note": "UK fee is \u00a33.95 (approx. $4.99 US equivalent) for guest orders or accounts crossing >70% return rate.",
-      "source_url": "https://www.asos.com/us/customer-care/returns-refunds/",
-      "verified_date": "2026-12-20"
+      "fee_waiver": "Free for qualifying low-return accounts keeping minimum order value",
+      "final_sale_note": "US orders pay $4.95 per parcel for guest or Fair Use returns (28 days); qualifying accounts are free. UK rate is \u00a33.95.",
+      "source_url": "https://www.asos.com/us/customer-care/returns-refunds/how-do-i-return-something-to-you-from-the-us/",
+      "verified_date": "2026-12-21"
     },
     {
       "brand": "Zara (US)",
