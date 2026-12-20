@@ -9,7 +9,7 @@ Verified return shipping fees, per-item restocking fees, cash-refund windows, st
 ## Key findings (Dec 2026)
 
 1. **Multi-item restocking fees multiply fast:** Returning 3 dresses to **ThredUp (US)** for a cash refund costs **$10.99 + (3 x $3.99) = $22.96** (or $11.97 even when taking shopping credit). **Azazie (US)** charges return shipping per item ($9.99 wedding dresses, $6.99 other dresses/suits, $3.99 other items) unless you take Azazie Account Balance or exchange.
-2. **Highest flat mail-in fees:** **Meshki (US)** ($16.99, store credit only for change of mind), **Birdy Grey (US)** ($15.00 by mail or $12.00 at Happy Returns), and **PrettyLittleThing (US)** ($14.99 per parcel).
+2. **Highest flat mail-in fees:** **Birdy Grey (US)** ($15.00 by mail or $12.00 at Happy Returns), **PrettyLittleThing (US)** ($14.99 per parcel), and **Meshki (US)** ($11.99 for cash refunds on full-price items within 14d or store credit within 21d; Canada store credit returns are $16.99 USD).
 3. **Outdated third-party fee tables:** Several public lists still show Zara US at $3.95 and H&M US at $3.99/$4.99. As of Dec 2026, official US mail-in fees are **$4.95 at Zara** and **$5.99 at H&M** (both free in store).
 4. **Tight cash-refund clocks:** **Oh Polly (US)** allows original-payment refunds for only **7 days** ($9.99 fee). **Aritzia (US)** switches regular-price returns from cash refund to store credit after **14 days** (sale items 50%+ off are final sale).
 5. **No fit returns on peer-to-peer resale:** **Poshmark**, **Depop**, and **Vinted** do not accept returns simply because an item does not fit (Poshmark offers optional paid Seel Worry-Free Returns on eligible items). **The RealReal** marks items 40%+ off as final sale.
@@ -18,7 +18,7 @@ Verified return shipping fees, per-item restocking fees, cash-refund windows, st
 
 | Store | Category | Region | Mail Fee (USD) | Per-Item Fee | Cash Window | Refund Type | Free Workaround / Notes | Official Source |
 |---|---|---|---:|---:|---:|---|---|---|
-| Meshki (US) | Evening & Event | US | $16.99 | $0.00 | 14d | Store credit only (change of mind) | None for change of mind | [Policy](https://www.meshki.us/pages/returns) |
+| Meshki (US) | Evening & Event | US | $11.99 | $0.00 | 14d | Cash refund (14d full price) or store credit (21d) | $11.99 US flat fee; Canada store credit is $16.99 USD | [Policy](https://www.meshki.us/pages/returns) |
 | PrettyLittleThing (US) | Fast Fashion | US | $14.99 | $0.00 | 21d | Original payment or store credit (+10%) | None (per parcel fee) | [Policy](https://www.prettylittlething.us/pages/informational/returns) |
 | Birdy Grey (US) | Bridesmaid & Wedding | US | $15.00 | $0.00 | 30d | Original payment, exchange, or eGift | $12 Happy Returns; free equal-value exchange | [Policy](https://www.birdygrey.com/pages/returns) |
 | ThredUp (US) | Resale | US | $10.99 | $3.99 | 14d | Original payment or shopping credit | $10.99 label waived for credit ($3.99/item stays) | [Policy](https://www.thredup.com/legal/terms) |
