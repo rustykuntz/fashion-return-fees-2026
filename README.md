@@ -1,6 +1,6 @@
 # Fashion Return Fees & Final-Sale Rules (2026 Dataset)
 
-Verified return shipping fees, per-item restocking fees, cash-refund windows, store-credit traps, and resale "no fit return" rules across **28 major US and global clothing stores**. Last checked **2026-12-20** against official retailer return policy pages.
+Verified return shipping fees, per-item restocking fees, cash-refund windows, store-credit traps, and resale "no fit return" rules across **31 major US and global clothing stores**. Last checked **2026-12-21** against official retailer return policy pages.
 
 - **Interactive calculator:** [borrowanything.app/tools/return-fee-calculator](https://borrowanything.app/tools/return-fee-calculator) (pick a store, cart price, and number of sizes to see the exact money lost on a return)
 - **Machine-readable files:** [`return-fees-2026.csv`](./return-fees-2026.csv) | [`return-fees-2026.json`](./return-fees-2026.json)
@@ -14,7 +14,7 @@ Verified return shipping fees, per-item restocking fees, cash-refund windows, st
 4. **Tight cash-refund clocks:** **Oh Polly (US)** allows original-payment refunds for only **7 days** ($9.99 fee). **Aritzia (US)** switches regular-price returns from cash refund to store credit after **14 days** (sale items 50%+ off are final sale).
 5. **No fit returns on peer-to-peer resale:** **Poshmark**, **Depop**, and **Vinted** do not accept returns simply because an item does not fit (Poshmark offers optional paid Seel Worry-Free Returns on eligible items). **The RealReal** marks items 40%+ off as final sale.
 
-## Full 28-retailer table
+## Full 31-retailer table
 
 | Store | Category | Region | Mail Fee (USD) | Per-Item Fee | Cash Window | Refund Type | Free Workaround / Notes | Official Source |
 |---|---|---|---:|---:|---:|---|---|---|
@@ -30,7 +30,9 @@ Verified return shipping fees, per-item restocking fees, cash-refund windows, st
 | Abercrombie & Fitch (US) | Everyday Apparel | US | $7.00 | $0.00 | 30d | Original payment or e-gift card | Free in-store or e-gift card (60d VIP) | [Policy](https://www.abercrombie.com/shop/wd/p/returns-and-exchanges-help) |
 | UNIQLO (US) | Everyday Apparel | US | $7.00 | $0.00 | 30d | Original payment or online exchange | Online orders are mail-only | [Policy](https://returns.narvar.com/uniqlo/returns) |
 | Azazie (US, dresses/suits) | Bridesmaid & Wedding | US | $6.99 | $6.99 | 30d | Original payment or Account Balance | Free for Account Balance, US exchanges, Try-On box | [Policy](https://www.azazie.com/return-policy) |
+| Lulus (US) | Evening & Event | US | $6.95 | $0.00 | 30d | Original payment, exchange, or store credit | Waived for online store credit or free same-style exchange | [Policy](https://www.lulus.com/returns) |
 | Princess Polly (US) | Evening & Event | US | $6.95 | $0.00 | 30d | Original payment or store credit | Waived for store credit | [Policy](https://us.princesspolly.com/pages/returns-exchanges) |
+| SKIMS (US) | Loungewear & Shapewear | US | $6.00 | $0.00 | 30d | Original payment or store credit | Waived for store credit or eligible SKIMS Rewards tiers | [Policy](https://skims.com/en-us/pages/returns) |
 | Fashion Nova (US) | Fast Fashion | US | $5.99 | $0.00 | 30d | Store credit only (e-gift card) | No cash refunds on standard returns | [Policy](https://returns.fashionnova.com/fashionnova/returns) |
 | H&M (US) | Fast Fashion | US | $5.99 | $0.00 | 30d | Original payment | Free in-store (excl. Puerto Rico) | [Policy](https://www2.hm.com/en_us/customer-service/returns.html) |
 | Anthropologie (US) | Dresses & Contemporary | US | $5.95 | $0.00 | 30d | Original payment or exchange | Free in-store and exchanges | [Policy](https://www.anthropologie.com/help/returns-exchanges) |
@@ -39,6 +41,7 @@ Verified return shipping fees, per-item restocking fees, cash-refund windows, st
 | Zara (US) | Fast Fashion | US | $4.95 | $0.00 | 30d | Original payment | Free in-store (UK mail/drop-off £2.95) | [Policy](https://www.zara.com/us/en/help-center/HowToReturn) |
 | ASOS (Frequent / Guest) | Fast Fashion | US / UK | $4.99 | $0.00 | 28d | Original payment | UK £3.95 for guest or >70% return rate | [Policy](https://www.asos.com/us/customer-care/returns-refunds/) |
 | Aritzia (US) | Dresses & Contemporary | US | $0.00 | $0.00 | 14d | Cash (14d), store credit (15-30d) | Free US w/ account; sale 50%+ off is final sale | [Policy](https://www.aritzia.com/us/en/returns-and-exchanges) |
+| Lululemon (US) | Activewear | US | $0.00 | $0.00 | 30d | Original payment or exchange | Free mail & in-store (holiday to Jan 23); WMTM final sale for non-members | [Policy](https://info.lululemon.com/help/returns) |
 | Mango (US) | Everyday Apparel | US | $0.00 | $0.00 | 30d | Original payment | Free in-store & USPS drop-off code | [Policy](https://shop.mango.com/us/en/help/returns) |
 | REVOLVE (US) | Evening & Event | US | $0.00 | $0.00 | 30d | Original payment (30d), exchange (60d) | Free prepaid US return label | [Policy](https://www.revolve.com/content/customerservice/returns/) |
 | House of CB | Evening & Event | US / UK | Buyer pays | $0.00 | 28d | Cash (full price), credit (sale) | No prepaid label; outbound shipping non-refundable | [Policy](https://app.houseofcb.com/returns) |
@@ -49,7 +52,7 @@ Verified return shipping fees, per-item restocking fees, cash-refund windows, st
 
 ## Methodology & corrections
 
-Fees reflect US standard online return policies (with UK/EU notes where applicable) verified on 2026-12-20. Retailers change return fees frequently by region, loyalty tier, and sale discount. Spot a policy change? Open a PR with the official policy URL and date.
+Fees reflect US standard online return policies (with UK/EU notes where applicable) verified on 2026-12-21. Retailers change return fees frequently by region, loyalty tier, and sale discount. Spot a policy change? Open a PR with the official policy URL and date.
 
 ## How shoppers avoid multi-size return fees
 

@@ -1,22 +1,22 @@
 {
   "title": "US & Global Fashion Return Fees and Final-Sale Rules (Dec 2026)",
-  "verified_date": "2026-12-20",
-  "retailer_count": 28,
+  "verified_date": "2026-12-21",
+  "retailer_count": 31,
   "calculator_url": "https://borrowanything.app/tools/return-fee-calculator",
   "license": "CC0-1.0",
   "retailers": [
     {
-      "brand": "Meshki (US)",
-      "category": "Evening & Event",
+      "brand": "Birdy Grey (US)",
+      "category": "Bridesmaid & Wedding",
       "region": "US",
-      "mail_fee_usd": 11.99,
+      "mail_fee_usd": 15.0,
       "per_item_fee_usd": 0.0,
-      "in_store_return": "Online only",
-      "refund_type": "Cash refund (14d full price) or store credit (21d)",
-      "window_days": 14,
-      "fee_waiver": "None ($11.99 US fee applies to cash refunds & store credit)",
-      "final_sale_note": "US orders pay $11.99 flat fee for cash refunds (14d, full-price styles; excludes promo codes, markdowns, Final Sale) or store credit (21d, valid 12 mo). Canada store credit returns pay $16.99 USD.",
-      "source_url": "https://www.meshki.us/pages/returns",
+      "in_store_return": "Happy Returns drop-off ($12)",
+      "refund_type": "Original payment, exchange, or eGift card",
+      "window_days": 30,
+      "fee_waiver": "Free equal-value US exchanges",
+      "final_sale_note": "$12 restocking/processing fee at Happy Returns, $15 by mail ($12 + $3). Swatches, personalized, final sale, and non-Canada international orders are final sale.",
+      "source_url": "https://www.birdygrey.com/pages/returns",
       "verified_date": "2026-12-20"
     },
     {
@@ -34,17 +34,17 @@
       "verified_date": "2026-12-20"
     },
     {
-      "brand": "Birdy Grey (US)",
-      "category": "Bridesmaid & Wedding",
+      "brand": "Meshki (US)",
+      "category": "Evening & Event",
       "region": "US",
-      "mail_fee_usd": 15.0,
+      "mail_fee_usd": 11.99,
       "per_item_fee_usd": 0.0,
-      "in_store_return": "Happy Returns drop-off ($12)",
-      "refund_type": "Original payment, exchange, or eGift card",
-      "window_days": 30,
-      "fee_waiver": "Free equal-value US exchanges",
-      "final_sale_note": "$12 restocking/processing fee at Happy Returns, $15 by mail ($12 + $3). Swatches, personalized, final sale, and non-Canada international orders are final sale.",
-      "source_url": "https://www.birdygrey.com/pages/returns",
+      "in_store_return": "Online only",
+      "refund_type": "Cash refund (14d full price) or store credit (21d)",
+      "window_days": 14,
+      "fee_waiver": "None ($11.99 US fee applies to cash refunds & store credit)",
+      "final_sale_note": "US orders pay $11.99 flat fee for cash refunds (14d, full-price styles; excludes promo codes, markdowns, Final Sale) or store credit (21d, valid 12 mo). Canada store credit returns pay $16.99 USD.",
+      "source_url": "https://www.meshki.us/pages/returns",
       "verified_date": "2026-12-20"
     },
     {
@@ -188,6 +188,34 @@
       "verified_date": "2026-12-20"
     },
     {
+      "brand": "Lulus (US)",
+      "category": "Evening & Event",
+      "region": "US",
+      "mail_fee_usd": 6.95,
+      "per_item_fee_usd": 0.0,
+      "in_store_return": "Happy Returns bar ($6.95)",
+      "refund_type": "Original payment, exchange, or online store credit",
+      "window_days": 30,
+      "fee_waiver": "Waived for online store credit or free same-style size/color exchanges",
+      "final_sale_note": "$6.95 deducted per return label or per Happy Returns QR code. Bundle items in one return to avoid paying $6.95 twice.",
+      "source_url": "https://www.lulus.com/returns",
+      "verified_date": "2026-12-21"
+    },
+    {
+      "brand": "SKIMS (US)",
+      "category": "Loungewear & Shapewear",
+      "region": "US",
+      "mail_fee_usd": 6.0,
+      "per_item_fee_usd": 0.0,
+      "in_store_return": "Online mail portal",
+      "refund_type": "Original payment or store credit",
+      "window_days": 30,
+      "fee_waiver": "Waived for store credit or eligible SKIMS Rewards tiers",
+      "final_sale_note": "$6.00 domestic return shipping deducted from original-payment refunds. Items must have tags and liners attached.",
+      "source_url": "https://skims.com/en-us/pages/returns",
+      "verified_date": "2026-12-21"
+    },
+    {
       "brand": "Fashion Nova (US)",
       "category": "Fast Fashion",
       "region": "US",
@@ -258,20 +286,6 @@
       "verified_date": "2026-12-20"
     },
     {
-      "brand": "Zara (US)",
-      "category": "Fast Fashion",
-      "region": "US",
-      "mail_fee_usd": 4.95,
-      "per_item_fee_usd": 0.0,
-      "in_store_return": "Free in-store",
-      "refund_type": "Original payment",
-      "window_days": 30,
-      "fee_waiver": "Free in-store returns with QR/receipt",
-      "final_sale_note": "Mail/drop-off fee is $4.95 in US (UK \u00a32.95). Older third-party tables still cite outdated $3.95.",
-      "source_url": "https://www.zara.com/us/en/help-center/HowToReturn",
-      "verified_date": "2026-12-20"
-    },
-    {
       "brand": "ASOS (Frequent / Guest)",
       "category": "Fast Fashion",
       "region": "US / UK",
@@ -283,6 +297,20 @@
       "fee_waiver": "Free for standard low-return accounts keeping minimum order value",
       "final_sale_note": "UK fee is \u00a33.95 (approx. $4.99 US equivalent) for guest orders or accounts crossing >70% return rate.",
       "source_url": "https://www.asos.com/us/customer-care/returns-refunds/",
+      "verified_date": "2026-12-20"
+    },
+    {
+      "brand": "Zara (US)",
+      "category": "Fast Fashion",
+      "region": "US",
+      "mail_fee_usd": 4.95,
+      "per_item_fee_usd": 0.0,
+      "in_store_return": "Free in-store",
+      "refund_type": "Original payment",
+      "window_days": 30,
+      "fee_waiver": "Free in-store returns with QR/receipt",
+      "final_sale_note": "Mail/drop-off fee is $4.95 in US (UK \u00a32.95). Older third-party tables still cite outdated $3.95.",
+      "source_url": "https://www.zara.com/us/en/help-center/HowToReturn",
       "verified_date": "2026-12-20"
     },
     {
@@ -340,6 +368,20 @@
       "final_sale_note": "No prepaid return label. Actual loss equals carrier postage (often $10-$25+) plus original shipping. Bundle deals (e.g. 3 for $280) are final sale.",
       "source_url": "https://app.houseofcb.com/returns",
       "verified_date": "2026-12-20"
+    },
+    {
+      "brand": "Lululemon (US)",
+      "category": "Activewear",
+      "region": "US",
+      "mail_fee_usd": 0.0,
+      "per_item_fee_usd": 0.0,
+      "in_store_return": "Free in-store (excl. outlets)",
+      "refund_type": "Original payment or exchange",
+      "window_days": 30,
+      "fee_waiver": "Free mail & in-store on regular-price items (holiday Oct 13-Dec 24 extended to Jan 23, 2027)",
+      "final_sale_note": "We Made Too Much markdowns are final sale for non-members. Lululemon Members can return/exchange eligible sale items in-store for a gift card.",
+      "source_url": "https://info.lululemon.com/help/returns",
+      "verified_date": "2026-12-21"
     },
     {
       "brand": "Poshmark",
