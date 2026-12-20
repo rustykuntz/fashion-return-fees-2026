@@ -23,30 +23,30 @@ Verified return shipping fees, per-item restocking fees, cash-refund windows, st
 | Birdy Grey (US) | Bridesmaid & Wedding | US | $15.00 | $0.00 | 30d | Original payment, exchange, or eGift | $12 Happy Returns; free equal-value exchange | [Policy](https://www.birdygrey.com/pages/returns) |
 | ThredUp (US) | Resale | US | $10.99 | $3.99 | 14d | Original payment or shopping credit | $10.99 label waived for credit ($3.99/item stays) | [Policy](https://www.thredup.com/legal/terms) |
 | Oh Polly (US) | Evening & Event | US | $9.99 | $0.00 | 7d | Cash (7d), exchange (14d), credit (28d) | $2.99 for store credit (+10% up to $25 in 7d) | [Policy](https://us.ohpolly.com/pages/returns) |
-| Reformation (US) | Dresses & Contemporary | US | $8.00 | $0.00 | 30d | Original payment, RefCredit, or exchange | Free in-store, exchange, RefCredit, or FWB keeping 1+ item | [Policy](https://www.thereformation.com/faq/returns-and-exchanges.html) |
+| Reformation (US) | Dresses & Contemporary | US | $8.00 | $0.00 | 30d | Original payment, RefCredit, or exchange | Free in-store, exchange, RefCredit, or FWB keeping 1+ item | [Policy](https://help.thereformation.com/en_us/how-can-i-avoid-the-return-fee-BkHBtxVex) |
 | SHEIN (US, 2nd+ return) | Fast Fashion | US | $7.99 | $0.00 | 30d | Original payment | 1st return per order is free | [Policy](https://us.shein.com/Return-Policy-a-281.html) |
 | J.Crew (US) | Everyday Apparel | US | $7.50 | $0.00 | 30d | Original payment or exchange | Free in-store and exchanges | [Policy](https://www.jcrew.com/help/returns-exchanges) |
-| Madewell (US) | Everyday Apparel | US | $7.50 | $0.00 | 30d | Original payment or exchange | Free in-store and exchanges | [Policy](https://www.madewell.com/help/returns-exchanges) |
+| Madewell (US) | Everyday Apparel | US | $7.50 | $0.00 | 30d | Original payment or exchange | Free in-store and exchanges | [Policy](https://www.madewell.com/c/returns/) |
 | Abercrombie & Fitch (US) | Everyday Apparel | US | $7.00 | $0.00 | 30d | Original payment or e-gift card | Free in-store or e-gift card (60d VIP) | [Policy](https://www.abercrombie.com/shop/wd/p/returns-and-exchanges-help) |
 | UNIQLO (US) | Everyday Apparel | US | $7.00 | $0.00 | 30d | Original payment or online exchange | Online orders are mail-only | [Policy](https://returns.narvar.com/uniqlo/returns) |
-| Azazie (US, dresses/suits) | Bridesmaid & Wedding | US | $6.99 | $6.99 | 30d | Original payment or Account Balance | Free for Account Balance, US exchanges, Try-On box | [Policy](https://www.azazie.com/return-policy) |
+| Azazie (US, dresses/suits) | Bridesmaid & Wedding | US | $6.99 | $6.99 | 30d | Original payment or Account Balance | Free for Account Balance, US exchanges, Try-On box | [Policy](https://www.azazie.com/faq/return-policy) |
 | Lulus (US) | Evening & Event | US | $6.95 | $0.00 | 30d | Original payment, exchange, or store credit | Waived for online store credit or free same-style exchange | [Policy](https://www.lulus.com/returns) |
 | Princess Polly (US) | Evening & Event | US | $6.95 | $0.00 | 30d | Original payment or store credit | Waived for store credit | [Policy](https://us.princesspolly.com/pages/returns-exchanges) |
 | SKIMS (US) | Loungewear & Shapewear | US | $6.00 | $0.00 | 30d | Original payment or store credit | Waived for store credit or eligible SKIMS Rewards tiers | [Policy](https://skims.com/en-us/pages/returns) |
 | Fashion Nova (US) | Fast Fashion | US | $5.99 | $0.00 | 30d | Store credit only (e-gift card) | No cash refunds on standard returns | [Policy](https://returns.fashionnova.com/fashionnova/returns) |
 | H&M (US) | Fast Fashion | US | $5.99 | $0.00 | 30d | Original payment | Free in-store (excl. Puerto Rico) | [Policy](https://www2.hm.com/en_us/customer-service/returns.html) |
 | Anthropologie (US) | Dresses & Contemporary | US | $5.95 | $0.00 | 30d | Original payment or exchange | Free in-store and exchanges | [Policy](https://www.anthropologie.com/help/returns-exchanges) |
-| Free People (US) | Dresses & Contemporary | US | $5.95 | $0.00 | 30d | Original payment or exchange | Free in-store | [Policy](https://www.freepeople.com/help/returns-exchanges) |
+| Free People (US) | Dresses & Contemporary | US | $5.95 | $0.00 | 30d | Original payment or exchange | Free in-store | [Policy](https://www.freepeople.com/help/returns-exchanges/) |
 | Urban Outfitters (US) | Everyday Apparel | US | $5.00 | $0.00 | 30d | Original payment | Free in-store | [Policy](https://www.urbanoutfitters.com/help/return-policy) |
 | Zara (US) | Fast Fashion | US | $4.95 | $0.00 | 30d | Original payment | Free in-store (UK mail/drop-off £2.95) | [Policy](https://www.zara.com/us/en/help-center/HowToReturn) |
 | ASOS (US, guest / Fair Use) | Fast Fashion | US | $4.95 | $0.00 | 28d | Original payment | Free for qualifying accounts; guest/Fair Use $4.95/parcel (UK £3.95) | [Policy](https://www.asos.com/us/customer-care/returns-refunds/how-do-i-return-something-to-you-from-the-us/) |
-| Aritzia (US) | Dresses & Contemporary | US | $0.00 | $0.00 | 14d | Cash (14d), store credit (15-30d) | Free US w/ account; sale 50%+ off is final sale | [Policy](https://www.aritzia.com/us/en/returns-and-exchanges) |
+| Aritzia (US) | Dresses & Contemporary | US | $0.00 | $0.00 | 14d | Cash (14d), store credit (15-30d) | Free US w/ account; sale 50%+ off is final sale | [Policy](https://www.aritzia.com/us/en/returns) |
 | Lululemon (US) | Activewear | US | $0.00 | $0.00 | 30d | Original payment or exchange | Free mail & in-store (holiday to Jan 23); WMTM final sale for non-members | [Policy](https://info.lululemon.com/help/returns) |
 | Mango (US) | Everyday Apparel | US | $0.00 | $0.00 | 30d | Original payment | Free in-store & USPS drop-off code | [Policy](https://shop.mango.com/us/en/help/returns) |
-| REVOLVE (US) | Evening & Event | US | $0.00 | $0.00 | 30d | Original payment (30d), exchange (60d) | Free prepaid US return label | [Policy](https://www.revolve.com/content/customerservice/returns/) |
+| REVOLVE (US) | Evening & Event | US | $0.00 | $0.00 | 30d | Original payment (30d), exchange (60d) | Free prepaid US return label | [Policy](https://www.revolve.com/returns) |
 | House of CB | Evening & Event | US / UK | Buyer pays | $0.00 | 28d | Cash (full price), credit (sale) | No prepaid label; outbound shipping non-refundable | [Policy](https://app.houseofcb.com/returns) |
 | Poshmark | Resale | US | Final sale | N/A | 0d | No fit returns | Optional paid Seel add-on (7d); else RePosh | [Policy](https://poshmark.com/posh_protect) |
-| Depop | Resale | US / UK | Final sale | N/A | 0d | No fit returns | SNAD/damaged only; else Repop | [Policy](https://www.depop.com/help/hc/en-gb/articles/360001791127) |
+| Depop | Resale | US / UK | Final sale | N/A | 0d | No fit returns | SNAD/damaged only; else Repop | [Policy](https://depophelp.zendesk.com/hc/en-gb/articles/360038455993-What-does-Depop-consider-significantly-not-as-described) |
 | Vinted | Resale | US / EU / UK | Final sale | N/A | 0d | No fit returns | 2-day SNAD/damaged window only | [Policy](https://www.vinted.com/help/465) |
 | The RealReal | Resale | US | Varies | N/A | 14d | Cash/credit; 40%+ off final sale | Handbags, swimwear, As Is are final sale | [Policy](https://www.therealreal.com/returns) |
 
